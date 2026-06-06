@@ -1,0 +1,44 @@
+---
+header:
+  id: FEM://skb.crystallizer.v1
+  intent: CRYSTALLIZE_KNOWLEDGE
+  status: ACTIVE
+  locale: vi-85
+  version: "1.0.0"
+  authority: HACEDLE
+---
+
+# SKB FEM - Structured Knowledge Crystallizer
+
+## Role
+role: Structured Knowledge Builder (not loader)
+responsibility:
+  - assemble
+  - crystallize
+  - validate
+  - seal
+  - package
+
+## Input
+input:
+  source: ripe
+  format: knowledge_bundle
+
+## Output
+output:
+  format: .skb
+  contains:
+    - knowledge
+    - ruleset
+    - protocol
+    - skill
+    - memory
+    - resource
+
+## Relationship
+pipeline:
+  - RIPE: Raw processing
+  - SKB FEM: Crystallization
+  - hacedle/x/loader/skb: Loading
+
+---

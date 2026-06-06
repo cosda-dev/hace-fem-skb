@@ -1,0 +1,14 @@
+---
+header:
+  id: RC://hace.fem.skb.rcbind.readme.v1
+  intent: DECLARE_README
+  status: DRAFT
+  locale: vi-85
+  version: "0.1.0"
+  authority: AS//hace.fem
+  updated_at: "2026-04-07"
+---
+
+# SKB RC Bind (FEM)
+
+RC compatibility checks for SKB registry selection.

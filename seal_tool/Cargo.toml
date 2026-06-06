@@ -1,0 +1,13 @@
+[package]
+name = "hace-fem-skb-seal-tool"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+hace-fem-skb = { path = "..", features = ["std"] }
+ed25519-dalek = "2.1"
+rr-fem-zes = { path = "../../../../rr/fem/zes" }
+rr-ze-lite = { path = "../../../../rr/infra/core/kernel/ze-lite" }
+
+[workspace]
